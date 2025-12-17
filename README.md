@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Estevan
 
-<!--
-**Estevangomez/Estevangomez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou **Analista de Sistemas e Desenvolvedor Full Stack**, com experiência no desenvolvimento de
+**sistemas web corporativos**, atuando principalmente com **Java e Spring Boot**.
 
-Here are some ideas to get you started:
+## 🧠 Stack Principal
+- Java | Spring Boot | Hibernate | Struts2
+- APIs REST
+- Oracle
+- JavaScript | HTML | CSS | Bootstrap
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experiência
+Atuo no desenvolvimento, manutenção e evolução de sistemas corporativos,
+implementando regras de negócio complexas, integrações e soluções backend e frontend.
+
+## 🚀 Em andamento
+Atualmente organizando projetos pessoais para demonstração de habilidades
+em **APIs REST** e **aplicações Full Stack**.
+
+📫 **Contato**
+- Email: gomes.estevan1@gmail.com
+- LinkedIn: https://www.linkedin.com/in/estevan-gomes-b5439b1a3

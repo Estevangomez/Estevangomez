@@ -21,3 +21,12 @@ em **APIs REST** e **aplicações Full Stack**.
 📫 **Contato**
 - Email: gomes.estevan1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/estevan-gomes-b5439b1a3
+
+
+## 📌 Interesses Técnicos
+- Desenvolvimento de APIs REST
+- Sistemas corporativos
+- Arquitetura de aplicações Java
+- Boas práticas e código limpo
+
+
